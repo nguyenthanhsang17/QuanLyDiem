@@ -1,0 +1,37 @@
+﻿<Window x:Class="QuanlydiemProject.ViewMark"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="ViewMark" Height="450" Width="800">
+    <Grid>
+        <ListView PreviewMouseLeftButtonUp="SelectC" ItemsSource="{Binding monHocs, UpdateSourceTrigger=PropertyChanged}" Margin="10,87,300,28">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Width="70" Header="Course ID" DisplayMemberBinding="{Binding Id}" />
+                    <GridViewColumn Width="150" Header="Name Class" DisplayMemberBinding="{Binding IdLopNavigation.TenLop}" />
+                    <GridViewColumn Width="130" Header="Name Subject" DisplayMemberBinding="{Binding MaMonNavigation.TenMon}" />
+                    <GridViewColumn Width="130" Header="Teacher" DisplayMemberBinding="{Binding TeacherNavigation.UserName}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="View Mark" FontSize="30px" HorizontalAlignment="Center" Margin="0,8,0,0" VerticalAlignment="Top"/>
+        <Label Content="Subject" HorizontalAlignment="Left" Margin="520,135,0,0" VerticalAlignment="Top"/>
+        <Label Content="Class" HorizontalAlignment="Left" Margin="520,174,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="subject" HorizontalAlignment="Left" Margin="589,140,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <TextBox IsEnabled="False" x:Name="class" HorizontalAlignment="Left" Margin="589,178,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="PT 1" HorizontalAlignment="Left" Margin="520,208,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="pt1" HorizontalAlignment="Left" Margin="589,212,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="PT 2" HorizontalAlignment="Left" Margin="520,244,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="pt2" HorizontalAlignment="Left" Margin="589,248,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="PT 3" HorizontalAlignment="Left" Margin="520,282,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="pt3" HorizontalAlignment="Left" Margin="589,286,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="Final exam" HorizontalAlignment="Left" Margin="518,321,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="final" HorizontalAlignment="Left" Margin="589,325,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="Teacher" HorizontalAlignment="Left" Margin="520,104,0,0" VerticalAlignment="Top"/>
+        <TextBlock IsEnabled="False" x:Name="teacher" HorizontalAlignment="Left" Margin="589,109,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Button Click="exit" Background="#FFFFF90C" Content="Exit" HorizontalAlignment="Left" Margin="626,386,0,0" VerticalAlignment="Top" Width="100"/>
+    </Grid>
+</Window>

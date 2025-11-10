@@ -1,0 +1,37 @@
+﻿<Window x:Class="QuanlydiemProject.ManageSubject"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="ManageSubject" Height="450" Width="800">
+    <Grid>
+        <ListView PreviewMouseLeftButtonUp="selectS" ItemsSource="{Binding monhoc, UpdateSourceTrigger=PropertyChanged}" Margin="22,110,251,27">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Width="100" Header="Code subject" DisplayMemberBinding="{Binding MaMon}" />
+                    <GridViewColumn Width="190" Header="Name subject" DisplayMemberBinding="{Binding TenMon}" />
+                    <GridViewColumn Width="60" Header="Status" DisplayMemberBinding="{Binding Status}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="Manage Subject" FontSize="30px" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top"/>
+        <Label Content="Code Subject:" HorizontalAlignment="Left" Margin="561,114,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="True" x:Name="code" HorizontalAlignment="Left" Margin="649,118,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="125" RenderTransformOrigin="0.088,-0.307"/>
+        <Label Content="Name Subject:" HorizontalAlignment="Left" Margin="562,159,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="subject" HorizontalAlignment="Left" Margin="649,163,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="125" RenderTransformOrigin="0.088,-0.307"/>
+        <Label Content="Status:" HorizontalAlignment="Left" Margin="561,208,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="status" HorizontalAlignment="Left" Margin="649,210,0,0" VerticalAlignment="Top" Width="125"/>
+        <Button Click="Create" Content="Create" HorizontalAlignment="Left" Margin="583,259,0,0" VerticalAlignment="Top" Width="80"/>
+        <Button Click="Update" Content="Update" HorizontalAlignment="Left" Margin="674,259,0,0" VerticalAlignment="Top" Width="80"/>
+        <Button Click="Back" Background="#FFFFF90C" Content="Back" HorizontalAlignment="Left" Margin="564,354,0,0" VerticalAlignment="Top" Width="207" Height="28"/>
+        <Label Content="Code" HorizontalAlignment="Left" Margin="22,66,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="code_s" HorizontalAlignment="Left" Margin="65,72,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Name" HorizontalAlignment="Left" Margin="200,67,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="name_s" HorizontalAlignment="Left" Margin="249,72,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <ComboBox x:Name="status_s" HorizontalAlignment="Left" Margin="388,70,0,0" VerticalAlignment="Top" Width="89" Height="22"/>
+        <Button Click="Search" Background="#FF12F995" Content="Search" HorizontalAlignment="Left" Margin="496,72,0,0" VerticalAlignment="Top" Width="50"/>
+        <Button Click="Refresh" Content="Refresh" HorizontalAlignment="Left" Margin="628,295,0,0" VerticalAlignment="Top" Width="80"/>
+    </Grid>
+</Window>

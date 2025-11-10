@@ -1,0 +1,25 @@
+﻿<Window x:Class="QuanlydiemProject.ViewCourse"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="ViewCourse" Height="450" Width="800">
+    <Grid>
+        <ListView PreviewMouseLeftButtonUp="selectC" ItemsSource="{Binding courses, UpdateSourceTrigger=PropertyChanged}" Margin="34,103,39,86">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Width="70" Header="Course ID" DisplayMemberBinding="{Binding Id}" />
+                    <GridViewColumn Width="170" Header="Name Class" DisplayMemberBinding="{Binding IdLopNavigation.TenLop}" />
+                    <GridViewColumn Width="150" Header="Name Subject" DisplayMemberBinding="{Binding MaMonNavigation.TenMon}" />
+                    <GridViewColumn Width="150" Header="Teacher" DisplayMemberBinding="{Binding TeacherNavigation.UserName}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="View Course" FontSize="20" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top"/>
+        <Button Click="Exit" Background="#FFFFF90C" Content="Exit" HorizontalAlignment="Left" Margin="210,359,0,0" VerticalAlignment="Top" Width="174"/>
+        <Button Click="detail" Content="View detail" HorizontalAlignment="Left" Margin="400,359,0,0" VerticalAlignment="Top" Width="163"/>
+
+    </Grid>
+</Window>
